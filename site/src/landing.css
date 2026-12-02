@@ -146,7 +146,7 @@
 
 .top.wide { max-width: calc(1400px + 2 * var(--lpg)); }
 
-/* Refs' Black Friday bar above the header (RefsBF.tsx), the same teal as refs.video's */
+/* Refs' offer bar above the header (RefsBF.tsx: REFS50), the same teal as refs.video's */
 .rbf { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(90deg, rgba(9,38,44,.96), rgba(22,92,103,.9) 50%, rgba(9,38,44,.96)), #0E3A41; box-shadow: inset 0 -1px 0 rgba(134,228,240,.75); }
 .rbf::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(100deg, transparent 38%, rgba(190,244,250,.12) 50%, transparent 62%) 0 0 / 220% 100% no-repeat; animation: rbf-streak 7s linear infinite; }
 @keyframes rbf-streak { from { background-position: 120% 0; } to { background-position: -120% 0; } }
@@ -159,4 +159,4 @@
 .rbf a:hover .rbf-go { background: #fff; }
 .rbf a:focus-visible { outline: 2px solid #86E4F0; outline-offset: -3px; }
 @media (max-width: 760px) { .rbf-time, .rbf-long { display: none; } .rbf a { gap: 10px; font-size: 13px; } }
-@media (max-width: 420px) { .rbf-tag { display: none; } }
+@media (max-width: 360px) { .rbf-tag { display: none; } }
