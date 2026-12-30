@@ -168,9 +168,9 @@ export function RefsUpsell() {
           <ReelRow films={FILMS.slice(6)} reverse />
         </div>
         <h2 id="up-h">Dolly polishes the recording. <span>Refs has the whole film.</span></h2>
-        <p className="up-sub">5,400+ launch videos taken apart shot by shot: timing, cuts, palette, type, motion and sound, each with a written blueprint. Plug it into Claude and it plans your launch film from real references.</p>
+        <p className="up-sub">12,000+ launch videos, demos, explainers and UGC ads taken apart shot by shot: timing, cuts, palette, type, motion and sound, each with a written blueprint. Plug it into Claude and it plans your video from real references.</p>
         <ul className="up-facts" role="list">
-          <li><b>5,400+</b><span>launch films, measured</span></li>
+          <li><b>12,000+</b><span>films, measured</span></li>
           <li><b>15</b><span>plates per film</span></li>
           <li><b>MCP</b><span>for Claude Code, Codex, Cursor</span></li>
         </ul>

@@ -24,7 +24,8 @@
 <link rel="preload" as="image" href="/hero/poster-record.jpg?v=dde0f4a2" fetchpriority="high" />
 </head>
 <body>
-<div id="root"></div>
+<!-- React replaces this when it mounts; crawlers that don't run scripts get the page's heading -->
+<div id="root"><div style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><h1>Screen recordings that edit themselves.</h1><p>Free, open-source Screen Studio alternative. Claude Code records, zooms and captions your screen recordings for you.</p></div></div>
 <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
